@@ -1,0 +1,57 @@
+.impact-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.impact-card::before {
+    content: '';
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    top: -40px;
+    right: -40px;
+
+    background: var(--primary);
+
+    opacity: 0.08;
+
+    border-radius: 50%;
+
+    filter: blur(10px);
+}
+
+.impact-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    border-radius: 14px;
+
+    background: rgba(22, 196, 127, 0.1);
+
+    color: var(--primary);
+
+    font-size: 22px;
+}
+
+.impact-number {
+    margin-bottom: 4px;
+
+    font-size: 30px;
+
+    color: var(--text);
+}
+
+.impact-label {
+    color: var(--text-muted);
+
+    font-size: 14px;
+}
