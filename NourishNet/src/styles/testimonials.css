@@ -1,0 +1,198 @@
+.testimonials-section {
+    padding: 110px 0;
+
+    background: var(--surface);
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.testimonials-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.testimonial-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 350px;
+
+    padding: 28px;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    background: var(--card);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(22, 196, 127, 0.25);
+
+    box-shadow: var(--shadow-md);
+}
+
+.testimonial-card.featured {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(22, 196, 127, 0.08),
+            var(--card)
+        );
+}
+
+
+/* =========================
+   QUOTE
+========================= */
+
+.quote-mark {
+    margin-bottom: 15px;
+
+    color: var(--primary);
+
+    font-family: Georgia, serif;
+
+    font-size: 50px;
+
+    line-height: 0.7;
+
+    opacity: 0.8;
+}
+
+.testimonial-text {
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   IMPACT
+========================= */
+
+.testimonial-impact {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: auto;
+    margin-bottom: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+}
+
+.testimonial-impact strong {
+    color: var(--primary);
+
+    font-size: 24px;
+}
+
+.testimonial-impact span {
+    margin-top: 3px;
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   PERSON
+========================= */
+
+.testimonial-person {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+}
+
+.person-avatar {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(22, 196, 127, 0.09);
+
+    font-size: 18px;
+}
+
+.testimonial-person strong {
+    display: block;
+
+    font-size: 12px;
+}
+
+.testimonial-person span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .testimonials-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .testimonial-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .testimonials-section {
+        padding: 80px 0;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card:last-child {
+        grid-column: auto;
+    }
+
+}

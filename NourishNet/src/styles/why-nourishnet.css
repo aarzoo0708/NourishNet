@@ -1,0 +1,436 @@
+.why-section {
+    position: relative;
+
+    padding: 120px 0;
+
+    background: var(--bg);
+
+    overflow: hidden;
+}
+
+.why-container {
+    width: 88%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.why-content h2 {
+    margin: 15px 0 22px;
+
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.1;
+
+    letter-spacing: -1.5px;
+}
+
+.why-content h2 span {
+    color: var(--primary);
+}
+
+.why-description {
+    max-width: 550px;
+
+    margin-bottom: 35px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BENEFITS
+========================= */
+
+.benefits-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 22px;
+
+    margin-bottom: 35px;
+}
+
+.benefit {
+    display: flex;
+
+    gap: 14px;
+
+    padding: 18px;
+
+    border: 1px solid transparent;
+
+    border-radius: 16px;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.benefit:hover {
+    background: rgba(255, 255, 255, 0.025);
+
+    border-color: var(--border);
+
+    transform: translateY(-3px);
+}
+
+.benefit-icon {
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: rgba(22, 196, 127, 0.09);
+
+    font-size: 18px;
+}
+
+.benefit h3 {
+    margin-bottom: 5px;
+
+    font-size: 14px;
+}
+
+.benefit p {
+    color: var(--text-muted);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   RIGHT VISUAL
+========================= */
+
+.why-visual {
+    position: relative;
+
+    min-height: 520px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Orbits */
+
+.impact-orbit {
+    position: absolute;
+
+    border: 1px solid rgba(22, 196, 127, 0.12);
+
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 360px;
+    height: 360px;
+}
+
+.orbit-two {
+    width: 470px;
+    height: 470px;
+
+    border-color: rgba(255, 138, 61, 0.07);
+}
+
+
+/* Center */
+
+.nourish-center {
+    position: relative;
+    z-index: 3;
+
+    width: 170px;
+    height: 170px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    border: 1px solid rgba(22, 196, 127, 0.3);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(22, 196, 127, 0.15),
+            rgba(13, 23, 38, 0.95) 70%
+        );
+
+    box-shadow:
+        0 0 60px rgba(22, 196, 127, 0.12);
+}
+
+.center-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 8px;
+
+    border-radius: 12px;
+
+    background: var(--primary);
+
+    color: white;
+
+    font-family: 'Sora', sans-serif;
+
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.nourish-center strong {
+    font-size: 14px;
+}
+
+.nourish-center span {
+    width: 110px;
+
+    margin-top: 4px;
+
+    color: var(--text-muted);
+
+    font-size: 9px;
+
+    line-height: 1.4;
+}
+
+
+/* Orbit cards */
+
+.orbit-card {
+    position: absolute;
+
+    z-index: 5;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 155px;
+
+    padding: 12px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    background: rgba(13, 23, 38, 0.9);
+
+    backdrop-filter: blur(12px);
+
+    box-shadow: var(--shadow-md);
+
+    animation: orbitFloat 4s ease-in-out infinite;
+}
+
+.orbit-card strong {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 11px;
+}
+
+.orbit-card span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: var(--text-muted);
+
+    font-size: 9px;
+}
+
+.orbit-icon {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: rgba(22, 196, 127, 0.1);
+
+    font-size: 16px;
+}
+
+.orbit-food {
+    top: 45px;
+    left: 0;
+}
+
+.orbit-ngo {
+    top: 45px;
+    right: 0;
+
+    animation-delay: 1s;
+}
+
+.orbit-impact {
+    bottom: 45px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    animation-delay: 2s;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes orbitFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.orbit-impact {
+    animation-name: impactFloat;
+}
+
+@keyframes impactFloat {
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-8px);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+    .why-container {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .why-content {
+        max-width: 700px;
+
+        margin: auto;
+
+        text-align: center;
+    }
+
+    .why-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .benefits-grid {
+        text-align: left;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .why-section {
+        padding: 80px 0;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-visual {
+        min-height: 430px;
+    }
+
+    .orbit-one {
+        width: 280px;
+        height: 280px;
+    }
+
+    .orbit-two {
+        width: 350px;
+        height: 350px;
+    }
+
+    .nourish-center {
+        width: 140px;
+        height: 140px;
+    }
+
+    .orbit-card {
+        min-width: 130px;
+
+        transform: scale(0.85);
+    }
+
+    .orbit-food {
+        left: -10px;
+    }
+
+    .orbit-ngo {
+        right: -10px;
+    }
+
+}

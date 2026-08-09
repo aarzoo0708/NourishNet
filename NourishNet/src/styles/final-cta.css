@@ -1,0 +1,197 @@
+.final-cta {
+    position: relative;
+
+    padding: 120px 0;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(22, 196, 127, 0.09),
+            rgba(255, 138, 61, 0.06)
+        );
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.cta-container {
+    position: relative;
+    z-index: 2;
+
+    width: 88%;
+    max-width: 750px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.cta-icon {
+    width: 68px;
+    height: 68px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+
+    border: 1px solid rgba(22, 196, 127, 0.25);
+
+    border-radius: 20px;
+
+    background: rgba(22, 196, 127, 0.1);
+
+    font-size: 30px;
+
+    box-shadow:
+        0 0 40px rgba(22, 196, 127, 0.1);
+
+    animation: ctaFloat 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.cta-container h2 {
+    margin: 15px 0 20px;
+
+    font-size: clamp(42px, 6vw, 68px);
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+}
+
+.cta-container h2 span {
+    color: var(--primary);
+}
+
+.cta-container > p {
+    max-width: 600px;
+
+    margin: 0 auto 32px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.cta-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.cta-note {
+    color: var(--text-muted);
+
+    font-size: 11px;
+}
+
+
+/* =========================
+   GLOWS
+========================= */
+
+.cta-glow {
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    filter: blur(100px);
+
+    pointer-events: none;
+}
+
+.cta-glow-left {
+    left: -200px;
+    bottom: -180px;
+
+    background: rgba(22, 196, 127, 0.08);
+}
+
+.cta-glow-right {
+    right: -200px;
+    top: -180px;
+
+    background: rgba(255, 138, 61, 0.06);
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes ctaFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .final-cta {
+        padding: 85px 0;
+    }
+
+    .cta-container h2 {
+        font-size: 43px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .cta-container > p {
+        font-size: 14px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+    }
+
+}
