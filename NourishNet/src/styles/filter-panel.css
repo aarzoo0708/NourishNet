@@ -1,0 +1,73 @@
+.filter-panel {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 25px 0;
+}
+
+.filter-label {
+    color: var(--text-muted);
+
+    font-size: 12px;
+}
+
+.filter-options {
+    display: flex;
+
+    gap: 8px;
+
+    overflow-x: auto;
+
+    scrollbar-width: none;
+}
+
+.filter-options::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-option {
+    flex-shrink: 0;
+
+    padding: 8px 15px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 999px;
+
+    background: transparent;
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.filter-option:hover {
+    border-color: var(--primary);
+
+    color: var(--primary);
+}
+
+.filter-option.active {
+    border-color: var(--primary);
+
+    background: rgba(22, 196, 127, 0.1);
+
+    color: var(--primary);
+}
+
+@media (max-width: 600px) {
+
+    .filter-panel {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}

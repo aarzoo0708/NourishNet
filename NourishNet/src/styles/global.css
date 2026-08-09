@@ -4,7 +4,6 @@
     /* Brand Colors */
     --primary: #16C47F;
     --primary-dark: #0B8F5A;
-
     --accent: #FF8A3D;
     --gold: #FFC857;
 
@@ -37,11 +36,21 @@
     --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.3);
 }
 
+
+/* =========================
+   RESET
+========================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+
+/* =========================
+   GLOBAL
+========================= */
 
 html {
     scroll-behavior: smooth;
@@ -49,8 +58,11 @@ html {
 
 body {
     font-family: 'Inter', sans-serif;
+
     background: var(--bg);
+
     color: var(--text);
+
     line-height: 1.6;
 }
 
@@ -82,4 +94,32 @@ a {
 img {
     max-width: 100%;
     display: block;
+}
+
+
+/* =========================
+   COMMON CONTAINER
+========================= */
+
+.section-container {
+    width: 88%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   COMMON SECTION TAG
+========================= */
+
+.section-tag {
+    display: inline-block;
+
+    color: var(--primary);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
 }

@@ -1,0 +1,387 @@
+.donation-details-page {
+    min-height: 100vh;
+
+    background: var(--bg);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.donation-details-hero {
+    padding: 120px 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 75% 30%,
+            rgba(22, 196, 127, 0.08),
+            transparent 35%
+        );
+}
+
+
+/* =========================
+   BACK LINK
+========================= */
+
+.back-link {
+    display: inline-block;
+
+    margin-bottom: 35px;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--primary);
+}
+
+
+/* =========================
+   LAYOUT
+========================= */
+
+.details-layout {
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+
+/* =========================
+   IMAGE / VISUAL
+========================= */
+
+.details-image {
+    position: relative;
+
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(22, 196, 127, 0.13),
+            rgba(255, 138, 61, 0.08)
+        );
+
+    box-shadow: var(--shadow-lg);
+}
+
+.details-category {
+    position: absolute;
+
+    top: 22px;
+    left: 22px;
+
+    padding: 8px 13px;
+
+    border-radius: 999px;
+
+    background: rgba(8, 17, 31, 0.8);
+
+    color: var(--text-secondary);
+
+    font-size: 10px;
+}
+
+.details-food-icon {
+    font-size: 120px;
+
+    filter:
+        drop-shadow(
+            0 20px 30px rgba(0, 0, 0, 0.25)
+        );
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.details-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 15px;
+
+    padding: 7px 12px;
+
+    border-radius: 999px;
+
+    background: rgba(22, 196, 127, 0.1);
+
+    color: var(--success);
+
+    font-size: 11px;
+}
+
+.details-status span {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: var(--success);
+}
+
+.details-content h1 {
+    margin-bottom: 20px;
+
+    font-size: clamp(38px, 5vw, 60px);
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+}
+
+.details-description {
+    max-width: 600px;
+
+    margin-bottom: 30px;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   INFORMATION
+========================= */
+
+.details-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+.details-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 16px;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-md);
+
+    background: var(--card);
+}
+
+.details-info > span {
+    font-size: 18px;
+}
+
+.details-info small {
+    display: block;
+
+    margin-bottom: 2px;
+
+    color: var(--text-muted);
+
+    font-size: 9px;
+}
+
+.details-info strong {
+    display: block;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+.details-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 18px;
+}
+
+.primary-action,
+.secondary-action {
+    padding: 13px 22px;
+
+    border-radius: var(--radius-md);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.primary-action {
+    border: none;
+
+    background: var(--primary);
+
+    color: #06140F;
+}
+
+.primary-action:hover {
+    transform: translateY(-2px);
+
+    background: #20D88F;
+}
+
+.secondary-action {
+    border: 1px solid var(--border);
+
+    background: var(--card);
+
+    color: var(--text);
+}
+
+.secondary-action:hover {
+    transform: translateY(-2px);
+
+    border-color: var(--primary);
+
+    color: var(--primary);
+}
+
+
+/* =========================
+   NOTE
+========================= */
+
+.details-note {
+    color: var(--text-muted);
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NOT FOUND
+========================= */
+
+.donation-not-found {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.donation-not-found > span {
+    font-size: 50px;
+}
+
+.donation-not-found h1 {
+    margin: 15px 0 8px;
+}
+
+.donation-not-found p {
+    margin-bottom: 20px;
+
+    color: var(--text-muted);
+
+    font-size: 13px;
+}
+
+.donation-not-found a {
+    color: var(--primary);
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .details-layout {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+    .details-image {
+        min-height: 350px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .donation-details-hero {
+        padding: 100px 0 70px;
+    }
+
+    .details-image {
+        min-height: 280px;
+    }
+
+    .details-food-icon {
+        font-size: 90px;
+    }
+
+    .details-content h1 {
+        font-size: 40px;
+    }
+
+    .details-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-actions {
+        flex-direction: column;
+    }
+
+    .primary-action,
+    .secondary-action {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,156 @@
+.donations-page {
+    min-height: 100vh;
+
+    background: var(--bg);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.donations-header {
+    padding: 150px 0 70px;
+
+    background:
+        radial-gradient(
+            circle at 70% 30%,
+            rgba(22, 196, 127, 0.08),
+            transparent 35%
+        );
+}
+
+.donations-header h1 {
+    max-width: 800px;
+
+    margin: 15px 0;
+
+    font-size: clamp(42px, 6vw, 68px);
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+}
+
+.donations-header h1 span {
+    color: var(--primary);
+}
+
+.donations-header p {
+    max-width: 600px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+.donation-search {
+    max-width: 650px;
+
+    margin-top: 30px;
+}
+
+
+/* =========================
+   LIST
+========================= */
+
+.donations-list {
+    padding: 50px 0 120px;
+
+    background: var(--surface);
+}
+
+.donations-result-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.donations-result-header h2 {
+    font-size: 24px;
+}
+
+.donations-result-header span {
+    color: var(--text-muted);
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.donations-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.no-donations {
+    padding: 80px 20px;
+
+    text-align: center;
+
+    border: 1px dashed var(--border);
+
+    border-radius: var(--radius-lg);
+}
+
+.no-donations > span {
+    font-size: 40px;
+}
+
+.no-donations h3 {
+    margin: 15px 0 7px;
+}
+
+.no-donations p {
+    color: var(--text-muted);
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+    .donations-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .donations-header {
+        padding: 120px 0 60px;
+    }
+
+    .donations-header h1 {
+        font-size: 43px;
+    }
+
+    .donations-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
